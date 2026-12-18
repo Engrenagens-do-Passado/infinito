@@ -1,0 +1,9 @@
+{
+  "version": 727,
+  "licensee": 75,
+  "patterns": ["*/S_Light*.xxx", "*/S_TWN_P.xxx", "*/Master_P.xxx", "*/XEntry_p.xxx"],
+  "classPatterns": ["World", "Level", "*Sequence*", "*Seq*", "*Interp*", "*LevelStreaming*"],
+  "propertyStart": null,
+  "configFiles": ["XGame/Config/DefaultGame.ini", "XGame/Config/DefaultEngine.ini"],
+  "configTerms": ["+BaseGame_Load_Map=", "+Package=S_Light_P", "+AdditionalLocalizationPaths=..\\..\\XGame\\Content\\Maps\\SP_Lighthouse"]
+}

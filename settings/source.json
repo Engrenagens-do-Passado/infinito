@@ -1,0 +1,25 @@
+{
+  "version": 1,
+  "targets": [
+    {
+      "id": "bioshock-infinite",
+      "name": "BioShock Infinite",
+      "relativeRoot": null,
+      "appId": 8870,
+      "outerLzo": "*.xxx",
+      "expectedExtensions": [
+        ".xxx"
+      ],
+      "bulkExtensions": [
+        ".tfc"
+      ],
+      "expectedRevisions": [
+        {
+          "version": 727,
+          "licensee": 75,
+          "byteOrder": "LE"
+        }
+      ]
+    }
+  ]
+}
